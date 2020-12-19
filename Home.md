@@ -1,5 +1,5 @@
 # Curso Angular Avanzado
-Curso Angular Avanzado de Fernando Herrera.
+Curso Angular Avanzado de Fernando Herrera.  
 Fecha de inicio 14-12-2020  
 
 ## Layouts
